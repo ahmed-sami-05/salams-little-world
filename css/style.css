@@ -1,0 +1,1979 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #100A10;
+    color: #F4DCE6;
+}
+
+.welcome-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    background:
+        radial-gradient(ellipse at center, #321526 0%, #190E18 55%, #100A10 100%);
+}
+
+/* Floral background */
+.welcome-page::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background-image:
+        linear-gradient(
+            rgba(16, 10, 16, 0.48),
+            rgba(16, 10, 16, 0.72)
+        ),
+        url("../assets/images/dark-roses.jpg");
+
+    background-size: cover;
+    background-position: center;
+    opacity: 0.65;
+}
+
+/* Main Card */
+.welcome-card {
+    width: 100%;
+    max-width: 520px;
+    padding: 50px 40px 35px;
+    text-align: center;
+
+    background: rgba(35, 17, 29, 0.91);
+
+    border: 1px solid rgba(217, 138, 168, 0.3);
+    border-radius: 28px;
+
+    box-shadow:
+        0 20px 70px rgba(0, 0, 0, 0.5),
+        0 0 35px rgba(169, 79, 117, 0.12);
+
+    position: relative;
+    z-index: 2;
+
+    backdrop-filter: blur(15px);
+}
+
+.top-decoration {
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.welcome-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+    animation: float 3s ease-in-out infinite;
+}
+
+.small-heading {
+    color: #D98AA8;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    line-height: 1.35;
+    color: #F4DCE6;
+    margin-bottom: 18px;
+}
+
+h1 span {
+    display: block;
+    color: #D98AA8;
+}
+
+.description {
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+    color: #C7A5B5;
+}
+
+.birthday-form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.birthday-form label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #E8C3D2;
+}
+
+.birthday-form input {
+    width: 100%;
+    padding: 15px;
+
+    border: 1px solid #754057;
+    border-radius: 14px;
+
+    background: #24131F;
+    color: #F4DCE6;
+
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+    color-scheme: dark;
+}
+
+.birthday-form input:focus {
+    border-color: #D98AA8;
+    box-shadow: 0 0 0 3px rgba(217, 138, 168, 0.15);
+}
+
+.birthday-form button {
+    border: 1px solid #D98AA8;
+    padding: 16px;
+    border-radius: 14px;
+
+    background: linear-gradient(135deg, #A94F75, #78334F);
+
+    color: white;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+
+    box-shadow: 0 6px 20px rgba(169, 79, 117, 0.2);
+}
+
+.birthday-form button:hover {
+    transform: translateY(-3px);
+    background: linear-gradient(135deg, #C66D91, #91415F);
+    box-shadow: 0 10px 25px rgba(217, 138, 168, 0.25);
+}
+
+.error-message {
+    min-height: 20px;
+    font-size: 13px;
+    color: #E99AB7;
+}
+
+.bottom-message {
+    margin-top: 28px;
+    font-family: 'Playfair Display', serif;
+    font-size: 14px;
+    color: #D98AA8;
+}
+
+.floating-decoration {
+    position: absolute;
+    z-index: 1;
+    user-select: none;
+    animation: float 4s ease-in-out infinite;
+    filter: drop-shadow(0 4px 12px rgba(217, 138, 168, 0.2));
+}
+
+.dove {
+    top: 10%;
+    right: 12%;
+    font-size: 65px;
+}
+
+.flower {
+    font-size: 45px;
+}
+
+.flower-one {
+    top: 20%;
+    left: 12%;
+}
+
+.flower-two {
+    bottom: 15%;
+    right: 12%;
+    animation-delay: 1s;
+}
+
+.flower-three {
+    bottom: 12%;
+    left: 15%;
+    animation-delay: 2s;
+}
+
+.heart {
+    font-size: 30px;
+}
+
+.heart-one {
+    top: 48%;
+    left: 5%;
+}
+
+.heart-two {
+    top: 55%;
+    right: 6%;
+    animation-delay: 1.5s;
+}
+
+.page-footer {
+    position: absolute;
+    bottom: 18px;
+    font-size: 11px;
+    color: #C18BA1;
+    text-align: center;
+    z-index: 2;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@media (max-width: 600px) {
+    .welcome-card {
+        padding: 40px 23px 28px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .dove {
+        font-size: 42px;
+        top: 5%;
+        right: 5%;
+    }
+
+    .flower {
+        font-size: 30px;
+    }
+
+    .heart {
+        font-size: 22px;
+    }
+
+    .welcome-page {
+        padding: 25px 15px 50px;
+    }
+}
+
+
+/* =================================
+   BIRTHDAY PAGE - NO SCROLL FIX
+================================= */
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.welcome-page {
+    height: 100vh;
+    height: 100dvh;
+    min-height: 0;
+
+    padding: 15px 20px 40px;
+    overflow: hidden;
+}
+
+/* Make the card more compact */
+.welcome-card {
+    max-width: 500px;
+    padding: 25px 35px 20px;
+}
+
+/* Reduce top decorations spacing */
+.top-decoration {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.welcome-icon {
+    font-size: 43px;
+    margin-bottom: 8px;
+}
+
+/* Typography */
+.small-heading {
+    font-size: 10px;
+    margin-bottom: 12px;
+}
+
+h1 {
+    font-size: 30px;
+    line-height: 1.2;
+    margin-bottom: 12px;
+}
+
+.description {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 19px;
+}
+
+/* Birthday form */
+.birthday-form {
+    gap: 10px;
+}
+
+.birthday-form label {
+    font-size: 13px;
+}
+
+.birthday-form input {
+    padding: 12px;
+    font-size: 14px;
+}
+
+.birthday-form button {
+    padding: 13px;
+    font-size: 14px;
+}
+
+.bottom-message {
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+/* Decorations */
+.dove {
+    top: 7%;
+    right: 9%;
+}
+
+.flower-one {
+    top: 15%;
+    left: 9%;
+}
+
+.heart-one {
+    top: 45%;
+    left: 5%;
+}
+
+.heart-two {
+    top: 45%;
+    right: 5%;
+}
+
+/* Short screens */
+@media (max-height: 700px) {
+    .welcome-card {
+        padding: 16px 30px 12px;
+    }
+
+    .welcome-icon {
+        font-size: 35px;
+        margin-bottom: 5px;
+    }
+
+    .top-decoration {
+        font-size: 24px;
+        margin-bottom: 2px;
+    }
+
+    h1 {
+        font-size: 26px;
+        margin-bottom: 8px;
+    }
+
+    .description {
+        margin-bottom: 12px;
+    }
+
+    .bottom-message {
+        margin-top: 8px;
+    }
+
+    .page-footer {
+        bottom: 8px;
+    }
+}
+
+/* =================================
+   SALAM'S WORLD
+================================= */
+
+[hidden] {
+    display: none !important;
+}
+
+body.world-unlocked {
+    height: auto;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+.main-world {
+    min-height: 100vh;
+    background:
+        radial-gradient(ellipse at top, #38192C, #100A10 75%);
+    color: #F4DCE6;
+    overflow: hidden;
+}
+
+.hero-section {
+    min-height: 100vh;
+    min-height: 100dvh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 40px 20px;
+    position: relative;
+}
+
+.hero-subtitle {
+    color: #D98AA8;
+    font-size: 11px;
+    letter-spacing: 4px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero-section h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 7vw, 65px);
+    color: #F4DCE6;
+    line-height: 1.3;
+}
+
+.hero-section h1 span {
+    display: block;
+    color: #D98AA8;
+}
+
+.hero-description {
+    max-width: 450px;
+    color: #C7A5B5;
+    line-height: 1.9;
+    margin-top: 15px;
+}
+
+.hero-teddy {
+    font-size: 100px;
+    margin: 25px 0;
+    animation: float 3s ease-in-out infinite;
+}
+
+.hero-message {
+    color: #E6A5BC;
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+}
+
+.hero-decoration {
+    position: absolute;
+    font-size: 45px;
+    animation: float 4s ease-in-out infinite;
+}
+
+.hero-flower {
+    top: 15%;
+    left: 12%;
+}
+
+.hero-heart {
+    bottom: 20%;
+    right: 12%;
+}
+
+.hero-dove {
+    top: 17%;
+    right: 13%;
+    font-size: 55px;
+}
+
+.scroll-indicator {
+    position: absolute;
+    bottom: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: #D98AA8;
+    font-size: 12px;
+    animation: float 2s infinite;
+}
+
+@media (max-width: 600px) {
+    .hero-teddy {
+        font-size: 80px;
+    }
+
+    .hero-decoration {
+        font-size: 30px;
+    }
+
+    .hero-dove {
+        font-size: 40px;
+    }
+}
+
+/* Enable scrolling after birthday verification */
+
+html.world-unlocked,
+body.world-unlocked {
+    height: auto !important;
+    min-height: 100%;
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+}
+
+html.world-unlocked {
+    scroll-behavior: smooth;
+}
+
+body.world-unlocked .main-world {
+    display: block;
+}
+
+
+/* =================================
+   SALAM'S CUTE ARCADE
+================================= */
+
+.arcade-section {
+    min-height: 100vh;
+    padding: 100px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    background:
+        radial-gradient(ellipse at center, #321525, #100A10 75%);
+}
+
+.arcade-section h2 {
+    font-family: 'Playfair Display', serif;
+    color: #F4DCE6;
+    font-size: clamp(28px, 5vw, 42px);
+    margin-bottom: 15px;
+}
+
+.arcade-description {
+    color: #C7A5B5;
+    line-height: 1.8;
+    max-width: 450px;
+    margin-bottom: 35px;
+}
+
+.game-card {
+    width: 100%;
+    max-width: 850px;
+    padding: 25px;
+    background: rgba(43, 20, 35, 0.92);
+    border: 1px solid rgba(217, 138, 168, 0.3);
+    border-radius: 25px;
+    box-shadow: 0 15px 50px rgba(0,0,0,0.3);
+}
+
+.game-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    text-align: left;
+    margin-bottom: 18px;
+}
+
+.game-label {
+    color: #D98AA8;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.game-top h3 {
+    color: #F4DCE6;
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    margin-top: 7px;
+}
+
+.level-counter {
+    background: #55243D;
+    color: #F4DCE6;
+    padding: 10px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.level-progress {
+    height: 7px;
+    background: #402234;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+#level-progress-fill {
+    width: 33.33%;
+    height: 100%;
+    background: linear-gradient(90deg, #A94F75, #E9A6BE);
+    border-radius: inherit;
+    transition: width 0.5s ease;
+}
+
+.game-canvas-container {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 18px;
+    border: 1px solid rgba(217, 138, 168, 0.25);
+    background: #F9E5E8;
+}
+
+#game-canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    touch-action: none;
+    cursor: crosshair;
+}
+
+.game-instruction {
+    color: #DFA5BB;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-top: 20px;
+}
+
+.game-status {
+    color: #F4DCE6;
+    font-weight: 600;
+    margin-top: 12px;
+    min-height: 24px;
+}
+
+.game-score {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 22px;
+    padding: 15px 18px;
+    background: #281522;
+    border-radius: 14px;
+}
+
+.game-score span {
+    color: #D98AA8;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.game-score strong {
+    color: #F4DCE6;
+    font-size: 17px;
+}
+
+.game-complete {
+    margin-top: 25px;
+    padding: 25px;
+    background: #51233B;
+    border: 1px solid #D98AA8;
+    border-radius: 20px;
+    animation: surprise-appear 0.7s ease;
+}
+
+.complete-emojis {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.game-complete h3 {
+    color: #F5C5D7;
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.game-complete p {
+    color: #F4DCE6;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+    .game-card {
+        padding: 14px;
+    }
+
+    .game-top h3 {
+        font-size: 16px;
+    }
+
+    .arcade-section {
+        padding: 75px 12px;
+    }
+}
+
+
+/* =================================
+   SALAM'S SECRET GARDEN
+================================= */
+
+.garden-section,
+.letter-section,
+.reasons-section,
+.gifts-section,
+.final-section {
+    min-height: 85vh;
+    padding: 100px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.garden-section {
+    background:
+        radial-gradient(ellipse at center, #3D1C30, #100A10 75%);
+}
+
+.garden-description,
+.letter-description,
+.reasons-description,
+.gifts-description {
+    max-width: 450px;
+    color: #C7A5B5;
+    font-size: 14px;
+    line-height: 1.9;
+    margin: 12px auto 30px;
+}
+
+.garden-section h2,
+.letter-section h2,
+.reasons-section h2,
+.gifts-section h2,
+.final-section h2 {
+    font-family: 'Playfair Display', serif;
+    color: #F4DCE6;
+    font-size: clamp(28px, 5vw, 42px);
+}
+
+/* Flower Garden */
+
+.flower-garden {
+    width: 100%;
+    max-width: 750px;
+    min-height: 220px;
+    margin: 25px auto;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.garden-flower {
+    font-size: clamp(40px, 7vw, 65px);
+    animation: garden-float 3s ease-in-out infinite;
+    filter: drop-shadow(0 8px 15px rgba(217, 138, 168, 0.2));
+}
+
+.garden-flower:nth-child(even) {
+    animation-delay: 1s;
+}
+
+.garden-flower:nth-child(3n) {
+    animation-delay: 1.5s;
+}
+
+@keyframes garden-float {
+    0%, 100% {
+        transform: translateY(0) rotate(-5deg);
+    }
+
+    50% {
+        transform: translateY(-18px) rotate(5deg);
+    }
+}
+
+.garden-note {
+    color: #E9A6BE;
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+}
+
+/* Secret Letter */
+
+.letter-section {
+    background:
+        radial-gradient(ellipse at center, #291321, #100A10 75%);
+}
+
+.envelope-button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+
+    border: 1px solid #A94F75;
+    background: #351829;
+    color: #F4DCE6;
+
+    padding: 25px 45px;
+    border-radius: 20px;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.envelope-button:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 35px rgba(217, 138, 168, 0.2);
+}
+
+.envelope-icon {
+    font-size: 65px;
+}
+
+.love-letter {
+    width: 100%;
+    max-width: 540px;
+    margin-top: 35px;
+    padding: 35px;
+
+    text-align: left;
+    background: #F5E2E8;
+    color: #65384D;
+
+    border-radius: 8px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.35);
+
+    animation: surprise-appear 0.7s ease;
+}
+
+.love-letter h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    margin-bottom: 22px;
+    color: #873F60;
+}
+
+.love-letter p {
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 16px;
+}
+
+.letter-decoration {
+    text-align: center;
+    font-size: 24px;
+    margin: 15px 0;
+}
+
+.letter-signature {
+    text-align: right;
+    color: #A94F75;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+}
+
+/* Reasons */
+
+.reasons-section {
+    background:
+        radial-gradient(ellipse at center, #3A1A2D, #100A10 75%);
+}
+
+.reasons-grid,
+.gifts-grid {
+    width: 100%;
+    max-width: 750px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin: 25px auto;
+}
+
+.reason-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+
+    padding: 25px 12px;
+    border-radius: 20px;
+    border: 1px solid rgba(217, 138, 168, 0.35);
+
+    background: #291522;
+    color: #F4DCE6;
+
+    cursor: pointer;
+    font-family: inherit;
+    transition: 0.3s ease;
+}
+
+.reason-card:hover {
+    transform: translateY(-7px);
+    background: #51233B;
+    border-color: #D98AA8;
+}
+
+.reason-card span {
+    font-size: 42px;
+}
+
+.reason-card strong {
+    font-size: 13px;
+}
+
+.reason-card small {
+    color: #C7A5B5;
+    font-size: 10px;
+}
+
+.reason-result,
+.gift-result {
+    width: 100%;
+    max-width: 500px;
+    padding: 25px;
+    margin-top: 20px;
+
+    background: #51233B;
+    border: 1px solid #D98AA8;
+    border-radius: 20px;
+
+    animation: surprise-appear 0.5s ease;
+}
+
+.reason-result span,
+.gift-result > span {
+    display: block;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.reason-result p,
+.gift-result p {
+    color: #F4DCE6;
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+.reason-card.active {
+    background: #78334F;
+    border-color: #E9A6BE;
+}
+
+/* Gifts */
+
+.gifts-section {
+    background:
+        radial-gradient(ellipse at center, #291321, #100A10 75%);
+}
+
+.gifts-grid {
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 600px;
+}
+
+.gift-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+
+    padding: 30px 15px;
+    background: #351829;
+    color: #F4DCE6;
+
+    border: 1px solid #A94F75;
+    border-radius: 20px;
+
+    cursor: pointer;
+    font-family: inherit;
+    transition: 0.3s ease;
+}
+
+.gift-card span {
+    font-size: 55px;
+    transition: 0.3s ease;
+}
+
+.gift-card:hover span {
+    transform: scale(1.2) rotate(10deg);
+}
+
+.gift-card:hover {
+    background: #51233B;
+    transform: translateY(-5px);
+}
+
+.gift-card small {
+    color: #E9A6BE;
+}
+
+.gift-result h3 {
+    font-family: 'Playfair Display', serif;
+    color: #F5C5D7;
+    margin-bottom: 12px;
+}
+
+/* Final Message */
+
+.final-section {
+    min-height: 100vh;
+    background:
+        linear-gradient(rgba(16, 10, 16, 0.8), rgba(16, 10, 16, 0.95)),
+        url("../assets/images/dark-roses.jpg") center / cover;
+}
+
+.final-dove {
+    font-size: 65px;
+    margin-bottom: 25px;
+    animation: float 3s infinite;
+}
+
+.final-message {
+    max-width: 570px;
+    margin: 25px auto;
+    color: #E8C3D2;
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    line-height: 2;
+}
+
+.final-flowers {
+    font-size: 32px;
+    margin: 20px 0;
+}
+
+.final-signature {
+    color: #D98AA8;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.final-heart {
+    color: #E9A6BE;
+    font-size: 55px;
+    margin-top: 25px;
+    animation: float 3s infinite;
+}
+
+/* Responsive */
+
+@media (max-width: 650px) {
+    .garden-section,
+    .letter-section,
+    .reasons-section,
+    .gifts-section,
+    .final-section {
+        padding: 75px 16px;
+    }
+
+    .reasons-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .gifts-grid {
+        gap: 10px;
+    }
+
+    .gift-card {
+        padding: 22px 8px;
+    }
+
+    .gift-card span {
+        font-size: 42px;
+    }
+
+    .love-letter {
+        padding: 25px 20px;
+    }
+
+    .flower-garden {
+        gap: 14px;
+    }
+}
+
+
+/* =================================
+   SALAM'S SPECIAL CHARACTER
+================================= */
+
+
+/* =================================
+   SALAM CIRCULAR PORTRAIT
+================================= */
+
+.hero-character {
+    position: relative;
+
+    width: 190px;
+    height: 190px;
+
+    margin: 25px 0 20px;
+
+    border-radius: 50%;
+    overflow: visible;
+
+    border: 3px solid #D98AA8;
+
+    box-shadow:
+        0 0 0 7px rgba(217, 138, 168, 0.10),
+        0 0 35px rgba(217, 138, 168, 0.28);
+
+    animation: character-float 4s ease-in-out infinite;
+}
+
+.hero-character img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 25%;
+
+    border: 3px solid #2B1423;
+}
+
+/* Floating Animation */
+
+@keyframes character-float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* Floating Decorations */
+
+.character-heart,
+.character-sparkle {
+    position: absolute;
+    pointer-events: none;
+    z-index: 3;
+
+    animation: heart-float 3s ease-in-out infinite;
+}
+
+.heart-left {
+    top: 15%;
+    left: -22px;
+    font-size: 23px;
+}
+
+.heart-right {
+    bottom: 20%;
+    right: -22px;
+    font-size: 22px;
+    animation-delay: 1s;
+}
+
+.character-sparkle {
+    top: 5%;
+    right: -12px;
+    font-size: 22px;
+    animation-delay: 1.5s;
+}
+
+@keyframes heart-float {
+    0%, 100% {
+        transform: translateY(0) scale(1);
+    }
+
+    50% {
+        transform: translateY(-9px) scale(1.12);
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .hero-character {
+        width: 165px;
+        height: 165px;
+        margin: 20px 0;
+    }
+}
+
+/* Short screens */
+
+@media (max-height: 700px) {
+    .hero-character {
+        width: 145px;
+        height: 145px;
+        margin: 12px 0;
+    }
+}
+
+
+.hero-section {
+    gap: 0;
+    padding: 35px 20px 65px;
+}
+
+.hero-section h1 {
+    margin-bottom: 10px;
+}
+
+.hero-description {
+    margin-top: 10px;
+}
+
+.hero-message {
+    margin-top: 5px;
+}
+
+.scroll-indicator {
+    bottom: 18px;
+}
+
+
+/* =================================
+   DO YOU LOVE ME - SALAM
+================================= */
+
+.love-question-section {
+    min-height: 100vh;
+    padding: 85px 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            #492037 0%,
+            #24121F 55%,
+            #100A10 100%
+        );
+}
+
+.love-question-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 5vw, 45px);
+    color: #F4DCE6;
+    margin-bottom: 12px;
+}
+
+.love-question-description {
+    color: #D5A9BB;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* Teddy Image */
+
+.teddy-picture {
+    position: relative;
+    width: 250px;
+    height: 250px;
+    margin: 15px 0 10px;
+
+    animation: teddy-float 4s ease-in-out infinite;
+}
+
+.teddy-picture img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+
+    filter: drop-shadow(0 10px 20px rgba(217, 138, 168, 0.15));
+}
+
+@keyframes teddy-float {
+    0%, 100% {
+        transform: translateY(0) rotate(-2deg);
+    }
+
+    50% {
+        transform: translateY(-12px) rotate(2deg);
+    }
+}
+
+/* Floating decorations */
+
+.teddy-heart {
+    position: absolute;
+    font-size: 25px;
+    animation: heart-float 3s ease-in-out infinite;
+}
+
+.teddy-heart.heart-one {
+    top: 15%;
+    left: -12px;
+}
+
+.teddy-heart.heart-two {
+    top: 35%;
+    right: -15px;
+    animation-delay: 1s;
+}
+
+.teddy-heart.heart-three {
+    top: 0;
+    right: 25px;
+    animation-delay: 1.5s;
+}
+
+.answer-hint {
+    color: #D98AA8;
+    font-size: 13px;
+    margin: 15px 0 20px;
+}
+
+/* Buttons area */
+
+.answer-area {
+    width: min(100%, 430px);
+    height: 150px;
+
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* YES Button */
+
+.yes-button,
+.no-button {
+    min-width: 112px;
+    padding: 15px 25px;
+
+    border-radius: 30px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition:
+        background 0.25s ease,
+        box-shadow 0.25s ease,
+        transform 0.25s ease;
+}
+
+.yes-button {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+
+    border: 1px solid #F0A7C1;
+    background: linear-gradient(135deg, #C65C86, #8F365D);
+
+    color: white;
+
+    box-shadow: 0 6px 25px rgba(217, 138, 168, 0.25);
+    z-index: 2;
+}
+
+.yes-button:hover {
+    transform: translate(-50%, -50%) scale(1.12);
+
+    box-shadow: 0 8px 30px rgba(217, 138, 168, 0.4);
+}
+
+/* NO Button */
+
+.no-button {
+    position: absolute;
+    left: 5%;
+    top: 8%;
+
+    border: 1px solid #B77A96;
+    background: #301A29;
+    color: #F4DCE6;
+
+    z-index: 3;
+
+    transition:
+        left 0.22s ease,
+        top 0.22s ease,
+        transform 0.22s ease;
+}
+
+.no-button.running {
+    animation: no-hop 0.35s ease;
+}
+
+@keyframes no-hop {
+    0% {
+        transform: scale(1);
+    }
+
+    40% {
+        transform: scale(0.85) rotate(-8deg);
+    }
+
+    75% {
+        transform: scale(1.12) rotate(8deg);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* YES Result */
+
+.love-answer-result {
+    width: 100%;
+    max-width: 480px;
+
+    padding: 30px 25px;
+    margin-top: 20px;
+
+    background: rgba(112, 45, 77, 0.55);
+    border: 1px solid #D98AA8;
+    border-radius: 25px;
+
+    box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+
+    animation: surprise-appear 0.7s ease;
+}
+
+.love-celebration {
+    font-size: 30px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.love-answer-result h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    color: #FFD0E0;
+    margin-bottom: 15px;
+}
+
+.love-answer-result p {
+    color: #F4DCE6;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.love-final-decoration {
+    color: #F0A7C1;
+    font-family: 'Playfair Display', serif;
+    margin-top: 20px;
+    font-style: italic;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .love-question-section {
+        padding: 65px 15px;
+    }
+
+    .teddy-picture {
+        width: 220px;
+        height: 220px;
+    }
+
+    .answer-area {
+        width: 100%;
+        max-width: 340px;
+    }
+
+    .yes-button,
+    .no-button {
+        min-width: 100px;
+        padding: 13px 20px;
+    }
+}
+
+
+/* NO button continuous hopping */
+
+.no-button {
+    will-change: left, top, transform;
+    box-shadow: 0 5px 18px rgba(217, 138, 168, 0.15);
+}
+
+.no-button.running {
+    animation: no-hop 0.35s ease;
+}
+
+/* YES celebration */
+
+.love-answer-result {
+    animation: love-celebration 0.9s ease;
+    box-shadow:
+        0 0 25px rgba(217, 138, 168, 0.2),
+        0 0 60px rgba(217, 138, 168, 0.12);
+}
+
+@keyframes love-celebration {
+    0% {
+        opacity: 0;
+        transform: scale(0.7) translateY(30px);
+    }
+
+    70% {
+        opacity: 1;
+        transform: scale(1.05);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+
+/* =================================
+   SALAM'S SPECIAL BOUQUET GIFT
+================================= */
+
+.gift-bouquet-wrapper {
+    width: 210px;
+    height: 210px;
+    position: relative;
+    margin: 10px auto 25px;
+
+    animation: bouquet-float 4s ease-in-out infinite;
+}
+
+.gift-bouquet-wrapper img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 50%;
+
+    border: 3px solid #D98AA8;
+
+    box-shadow:
+        0 0 0 7px rgba(217, 138, 168, 0.10),
+        0 0 35px rgba(217, 138, 168, 0.25);
+}
+
+@keyframes bouquet-float {
+    0%, 100% {
+        transform: translateY(0) rotate(-2deg);
+    }
+
+    50% {
+        transform: translateY(-12px) rotate(2deg);
+    }
+}
+
+/* Floating hearts around bouquet */
+
+.bouquet-heart {
+    position: absolute;
+    pointer-events: none;
+    animation: heart-float 3s ease-in-out infinite;
+}
+
+.bouquet-heart-one {
+    top: 10%;
+    left: -20px;
+    font-size: 25px;
+}
+
+.bouquet-heart-two {
+    top: 0;
+    right: 5px;
+    font-size: 23px;
+    animation-delay: 1s;
+}
+
+.bouquet-heart-three {
+    bottom: 15%;
+    right: -20px;
+    font-size: 25px;
+    animation-delay: 1.5s;
+}
+
+@media (max-width: 600px) {
+    .gift-bouquet-wrapper {
+        width: 180px;
+        height: 180px;
+    }
+}
+
+
+/* =====================================
+   SALAM'S DREAMY AMBIENT BACKGROUND
+===================================== */
+
+#ambient-effects {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+
+    overflow: hidden;
+    pointer-events: none;
+
+    z-index: 20;
+}
+
+/* Falling Flowers */
+
+#falling-elements {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+}
+
+.falling-petal {
+    position: absolute;
+    top: -50px;
+
+    pointer-events: none;
+    user-select: none;
+
+    opacity: 0;
+    will-change: transform;
+
+    animation: petal-fall linear forwards;
+
+    filter: drop-shadow(0 2px 5px rgba(217, 138, 168, 0.15));
+}
+
+@keyframes petal-fall {
+
+    0% {
+        opacity: 0;
+        transform: translate3d(0, -30px, 0) rotate(0deg);
+    }
+
+    10% {
+        opacity: 0.7;
+    }
+
+    50% {
+        transform: translate3d(45px, 50vh, 0) rotate(180deg);
+    }
+
+    85% {
+        opacity: 0.6;
+    }
+
+    100% {
+        opacity: 0;
+        transform: translate3d(-35px, 110vh, 0) rotate(360deg);
+    }
+}
+
+/* Flying Dove */
+
+#flying-dove {
+    position: fixed;
+
+    top: 16%;
+    left: -100px;
+
+    font-size: 42px;
+
+    opacity: 0;
+
+    filter: drop-shadow(0 4px 8px rgba(217, 138, 168, 0.2));
+
+    animation: dove-flight 17s linear infinite;
+
+    animation-delay: 3s;
+}
+
+@keyframes dove-flight {
+
+    0% {
+        left: -100px;
+        top: 18%;
+        opacity: 0;
+        transform: scale(0.8) rotate(-5deg);
+    }
+
+    8% {
+        opacity: 0.85;
+    }
+
+    30% {
+        top: 12%;
+        transform: scale(1) rotate(5deg);
+    }
+
+    60% {
+        top: 20%;
+        transform: scale(1.05) rotate(-3deg);
+    }
+
+    90% {
+        opacity: 0.8;
+    }
+
+    100% {
+        left: calc(100% + 100px);
+        top: 14%;
+        opacity: 0;
+        transform: scale(0.9) rotate(5deg);
+    }
+}
+
+/* Floating Sparkles */
+
+.ambient-sparkle {
+    position: absolute;
+
+    font-size: 15px;
+
+    pointer-events: none;
+
+    animation: sparkle-float 4s ease-in-out forwards;
+}
+
+@keyframes sparkle-float {
+
+    0% {
+        opacity: 0;
+        transform: translateY(15px) scale(0.5);
+    }
+
+    40% {
+        opacity: 0.7;
+        transform: translateY(-10px) scale(1);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateY(-35px) scale(0.6);
+    }
+}
+
+/* Mobile Optimization */
+
+@media (max-width: 600px) {
+
+    .falling-petal {
+        font-size: 16px !important;
+    }
+
+    #flying-dove {
+        font-size: 30px;
+    }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #flying-dove,
+    .falling-petal,
+    .ambient-sparkle {
+        animation: none !important;
+        display: none !important;
+    }
+
+}
+
+/* =====================================
+   SALAM'S ROMANTIC FLOWER BACKGROUND
+===================================== */
+
+#ambient-effects {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    overflow: hidden;
+    pointer-events: none;
+
+    background:
+        linear-gradient(
+            rgba(16, 5, 13, 0.30),
+            rgba(16, 5, 13, 0.48)
+        ),
+        url("../assets/images/backgroundflowers.jpg")
+        center center / cover no-repeat;
+}
+
+/* Keep website content above background */
+
+main {
+    position: relative;
+    z-index: 1;
+}
+
+/* Realistic falling rose petals */
+
+.falling-petal {
+    position: absolute;
+    top: -50px;
+
+    width: 16px;
+    height: 23px;
+
+    border-radius: 85% 0 85% 0;
+
+    background: linear-gradient(
+        135deg,
+        #F16B91,
+        #A20E3B 65%,
+        #57051F
+    );
+
+    box-shadow:
+        inset 2px 2px 4px rgba(255,255,255,0.2),
+        0 2px 8px rgba(80,0,20,0.3);
+
+    pointer-events: none;
+
+    animation: realistic-petal-fall linear forwards;
+
+    will-change: transform, opacity;
+}
+
+@keyframes realistic-petal-fall {
+
+    0% {
+        transform:
+            translate3d(0, -30px, 0)
+            rotate(0deg);
+
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 0.85;
+    }
+
+    35% {
+        transform:
+            translate3d(45px, 30vh, 0)
+            rotate(140deg);
+    }
+
+    65% {
+        transform:
+            translate3d(-30px, 65vh, 0)
+            rotate(260deg);
+    }
+
+    90% {
+        opacity: 0.7;
+    }
+
+    100% {
+        transform:
+            translate3d(55px, 110vh, 0)
+            rotate(420deg);
+
+        opacity: 0;
+    }
+}
+
+/* Different petal sizes */
+
+.falling-petal.small {
+    width: 10px;
+    height: 15px;
+}
+
+.falling-petal.large {
+    width: 21px;
+    height: 29px;
+}
+
+/* Dove stays visible above background */
+
+#flying-dove {
+    z-index: 2;
+}
+
+/* Respect reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+    .falling-petal {
+        display: none;
+    }
+}
+/* =====================================
+   GLOBAL ROMANTIC ROSE BACKGROUND
+===================================== */
+
+/* Main fixed background */
+#ambient-effects {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            rgba(16, 5, 13, 0.48),
+            rgba(16, 5, 13, 0.58)
+        ),
+        url("../assets/images/dark-roses.jpg")
+        center center / cover no-repeat;
+}
+
+/* Main content above background */
+main,
+.main-world {
+    position: relative;
+    z-index: 1;
+}
+
+/* Remove section backgrounds */
+.main-world,
+.hero-section,
+.arcade-section,
+.garden-section,
+.letter-section,
+.reasons-section,
+.gifts-section,
+.love-question-section,
+.final-section {
+    background: transparent !important;
+}
+
+
+/* Keep the rose background fixed while scrolling */
+body.world-unlocked {
+    background: #100A10;
+}

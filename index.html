@@ -1,0 +1,424 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fff0f5">
+
+    <title>A Little World for Salam 🕊️</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+   
+    <!-- Ambient Background Effects -->
+    <div id="ambient-effects">
+    <div id="falling-elements"></div>
+    </div>
+
+    <main class="welcome-page">
+
+        <div class="floating-decoration dove">🕊️</div>
+        <div class="floating-decoration flower flower-one">🌸</div>
+        <div class="floating-decoration flower flower-two">🌷</div>
+        <div class="floating-decoration heart heart-one">💗</div>
+        <div class="floating-decoration heart heart-two">💕</div>
+        <div class="floating-decoration flower flower-three">🌼</div>
+
+        <section class="welcome-card">
+
+            <div class="top-decoration">🎀</div>
+
+            <div class="welcome-icon">🕊️</div>
+
+            <p class="small-heading">A LITTLE SURPRISE FOR YOU</p>
+
+            <h1>
+                This website is specially made
+                <span>for my girlfriend</span>
+            </h1>
+
+            <p class="description">
+                If you are her... 💗
+                <br>
+                Prove it by entering your birthday!
+            </p>
+
+            <div class="birthday-form">
+
+                <label for="birthday">
+                    When is your birthday, my girl? 🌷
+                </label>
+
+                <input
+                    type="date"
+                    id="birthday"
+                    required
+                >
+
+                <button id="unlock-btn">
+                    Unlock My Surprise 💌
+                </button>
+
+                <p id="error-message" class="error-message"></p>
+
+            </div>
+
+            <div class="bottom-message">
+                Made with love, just for Salam 💗
+            </div>
+
+        </section>
+
+        <div class="page-footer">
+            Forever surrounded by flowers & love 🌸
+        </div>
+
+    </main>
+
+
+ <!-- SALAM'S WORLD -->
+ <main class="main-world" id="main-world" hidden>
+
+    <section class="hero-section">
+
+        <div class="hero-decoration hero-flower">🌹</div>
+        <div class="hero-decoration hero-heart">💗</div>
+        <div class="hero-decoration hero-dove">🕊️</div>
+
+        <p class="hero-subtitle">A WORLD MADE WITH LOVE</p>
+
+        <h1>
+            Welcome to
+            <span>Salam's World</span>
+        </h1>
+
+        <p class="hero-description">
+            A little place filled with flowers,
+            happiness and endless love.
+        </p>
+
+       
+        <div class="hero-character">
+          <img
+          src="assets/images/salam-character.jpg"
+          alt="A special girl for Salam"
+          >
+          <span class="character-heart heart-left">💗</span>
+          <span class="character-heart heart-right">💕</span>
+          <span class="character-sparkle">✨</span>
+        </div>
+
+
+        <p class="hero-message">
+            You are the prettiest flower in this world, Salam 🌸
+        </p>
+
+        <div class="scroll-indicator">
+            <span>Scroll down for your surprises</span>
+            <span>↓</span>
+        </div>
+
+    </section>
+
+ <!-- SALAM'S ARCADE GAME -->
+ <section class="arcade-section" id="arcade-game">
+
+    <p class="section-subtitle">LET'S PLAY SOMETHING CUTE</p>
+
+    <h2>Salam's Little Arcade 🎮</h2>
+
+    <p class="arcade-description">
+        Three little challenges, made just for you!
+        Can you complete them all, Salam? 💗
+    </p>
+
+    <div class="game-card">
+
+        <div class="game-top">
+            <div>
+                <span class="game-label">CURRENT LEVEL</span>
+                <h3 id="level-title">Level 1: Basketball 🏀</h3>
+            </div>
+
+            <div class="level-counter" id="level-counter">
+                1 / 3
+            </div>
+        </div>
+
+        <div class="level-progress">
+            <div id="level-progress-fill"></div>
+        </div>
+
+        <div class="game-canvas-container">
+            <canvas id="game-canvas" width="900" height="480">
+                Your browser does not support Canvas.
+            </canvas>
+        </div>
+
+        <p class="game-instruction" id="game-instruction">
+            Pull the ball backwards, aim at the basket and release! 🏀
+        </p>
+
+        <div class="game-status" id="game-status">
+            Ready, Salam? Let's make a basket! 💗
+        </div>
+
+        <div class="game-score">
+            <span>YOUR SCORE</span>
+            <strong id="game-score">0 / 3</strong>
+        </div>
+
+        <div class="game-complete" id="game-complete" hidden>
+            <div class="complete-emojis">🏆 🌸 🎁 💗 🧸</div>
+
+            <h3>You Did It, Salam!!</h3>
+
+            <p>
+                You're amazing! You completed all three challenges.
+                Sending you a million flowers! 🌷
+            </p>
+        </div>
+
+    </div>
+
+ </section>
+
+
+ <!-- SECRET LOVE LETTER -->
+ <section class="letter-section">
+
+    <p class="section-subtitle">A MESSAGE FROM MY HEART</p>
+
+    <h2>A Secret Letter for You 💌</h2>
+
+    <p class="letter-description">
+        There's something I've been wanting to tell you...
+    </p>
+
+    <button class="envelope-button" id="envelope-button"
+            aria-label="Open your love letter">
+
+        <span class="envelope-icon" id="envelope-icon">💌</span>
+
+        <span>Open your letter, Salam</span>
+
+    </button>
+
+    <div class="love-letter" id="love-letter" hidden>
+
+        <div class="letter-decoration">🌹 💗 🌹</div>
+
+        <h3>My Dearest Salam,</h3>
+
+        <p>
+            I made this little world just for you.
+            Every flower, every heart and every little surprise
+            is a small way of reminding you how special you are.
+        </p>
+
+        <p>
+            I hope whenever you visit this place,
+            it makes you smile and reminds you that
+            someone is always wishing you happiness.
+        </p>
+
+        <p>
+            You deserve beautiful days, endless flowers
+            and all the happiness in the world.
+        </p>
+
+        <p class="letter-signature">
+            With all my love, Always yours 💗
+        </p>
+
+        <div class="letter-decoration">🕊️ 🌷 ✨</div>
+
+    </div>
+
+ </section>
+
+
+
+ <!-- DO YOU LOVE ME SECTION -->
+ <section class="love-question-section" id="love-question">
+
+    <p class="section-subtitle">A VERY IMPORTANT QUESTION</p>
+
+    <h2>Salam, Do You Love Me?</h2>
+
+    <p class="love-question-description">
+        My little dove, I have something to ask you... 🕊️
+    </p>
+
+    <div class="teddy-picture">
+        <img
+            src="assets/images/salam-teddy.jpg"
+            alt="A teddy bear holding beautiful flowers for Salam"
+        >
+        <span class="teddy-heart heart-one">💗</span>
+        <span class="teddy-heart heart-two">💕</span>
+        <span class="teddy-heart heart-three">✨</span>
+    </div>
+
+    <p class="answer-hint">
+        Choose your answer carefully, Salam! 🎀
+    </p>
+
+    <div class="answer-area" id="answer-area">
+
+        <button class="yes-button" id="yes-button">
+            YES! 💗
+        </button>
+
+        <button class="no-button" id="no-button">
+            NO 🙈
+        </button>
+
+    </div>
+
+    <div class="love-answer-result" id="love-answer-result" hidden>
+
+        <div class="love-celebration">
+            💗 🌹 🧸 🎁 🕊️ 💐
+        </div>
+
+        <h3>I KNEW IT, SALAM!! 🥹</h3>
+
+        <div class="love-final-decoration">
+            Forever my favorite girl 🌷
+        </div>
+
+    </div>
+
+ </section>
+
+
+
+ <!-- LITTLE GIFTS -->
+ <section class="gifts-section">
+
+    <p class="section-subtitle">LITTLE PRESENTS FOR YOU</p>
+
+    <h2>Choose Your Little Gift 🎁</h2>
+
+    <p class="gifts-description">
+        I wonder what's waiting inside...
+    </p>
+
+    <div class="gifts-grid">
+
+        <button class="gift-card" data-gift="0">
+            <span>🎁</span>
+            <small>Gift One</small>
+        </button>
+
+        <button class="gift-card" data-gift="1">
+            <span>🎀</span>
+            <small>Gift Two</small>
+        </button>
+
+        <button class="gift-card" data-gift="2">
+            <span>💝</span>
+            <small>Gift Three</small>
+        </button>
+
+    </div>
+
+    
+ <div class="gift-result" id="gift-result" hidden>
+
+    <span id="gift-emoji">🎁</span>
+
+    <!-- Gift One: Bouquet 🌹 -->
+    <div class="gift-bouquet-wrapper" id="gift-bouquet-wrapper" hidden>
+        <img
+            src="assets/images/salam-bouquet.jpg"
+            alt="A beautiful bouquet of roses for Salam"
+        >
+        <span class="bouquet-heart bouquet-heart-one">💗</span>
+        <span class="bouquet-heart bouquet-heart-two">✨</span>
+        <span class="bouquet-heart bouquet-heart-three">💕</span>
+    </div>
+
+    <!-- Gift Two: Teddy Hugs 🧸-->
+    <div class="gift-bouquet-wrapper" id="gift-hugs-wrapper" hidden>
+        <img
+            src="assets/images/salam-hugs.jpg"
+            alt="Two cute teddy bears hugging"
+        >
+        <span class="bouquet-heart bouquet-heart-one">💗</span>
+        <span class="bouquet-heart bouquet-heart-two">✨</span>
+        <span class="bouquet-heart bouquet-heart-three">💕</span>
+    </div>
+
+    <!-- Gift Three: Love Letter 💌  -->
+    <div class="gift-bouquet-wrapper" id="gift-letter-wrapper" hidden>
+        <img
+            src="assets/images/salam-letter.jpg"
+            alt="A cute love letter for Salam"
+        >
+        <span class="bouquet-heart bouquet-heart-one">💗</span>
+        <span class="bouquet-heart bouquet-heart-two">✨</span>
+        <span class="bouquet-heart bouquet-heart-three">💕</span>
+    </div>
+
+    <h3 id="gift-title"></h3>
+
+    <p id="gift-message"></p>
+
+ </div>
+
+
+ </section>
+
+
+ <!-- FINAL MESSAGE -->
+ <section class="final-section">
+
+    <div class="final-dove">🕊️</div>
+
+    <p class="section-subtitle">ONE LAST THING...</p>
+
+    <h2>To My Beautiful Salam</h2>
+
+    <p class="final-message">
+        Out of all the flowers in this world,
+        you will always be my favorite one.
+        <br><br>
+        I hope your life is always as beautiful
+        as the smile you bring to my world.
+    </p>
+
+    <div class="final-flowers">
+        🌹 🌸 💗 🌷 💐
+    </div>
+
+    <p class="final-signature">
+        Made with love, just for you, Salam.
+    </p>
+
+    <div class="final-heart">♡</div>
+
+ </section>
+
+
+
+ </main>
+
+    <script src="js/birthday.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/surprises.js"></script>
+    <script src="js/game.js"></script>
+    <script src="js/ambient.js"></script>
+
+</body>
+</html>
